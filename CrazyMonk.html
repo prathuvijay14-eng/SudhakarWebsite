@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>SMOSH | Own Your Attitude</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <header class="main-header">
+
+        <div class="header-row">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/SMOSH.WHITELOGO.PNG" alt="SMOSH Logo">
+                </a>
+            </div>
+
+            <nav class="nav-left">
+
+                <div class="dropdown">
+                    <a href="#">Shop By Category</a>
+                    <div class="dropdown-menu">
+                        <h4>T-SHIRTS</h4>
+                        <a href="#">New Arrivals</a>
+                        <a href="#">Oversized</a>
+                        <a href="#">Relaxed Fit</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <a href="#">Shop By Collection</a>
+                    <div class="dropdown-menu">
+                        <a href="#">Minimal</a>
+                        <a href="#">New Arrivals</a>
+                        <a href="#">Best Sellers</a>
+                        <a href="#">Everyday Wear</a>
+                    </div>
+                </div>
+                <a href="#">Sale</a>
+
+                <div class="dropdown">
+                    <a href="#">Policy</a>
+                    <div class="dropdown-menu">
+                        <a href="return-policy.html">Return Policy</a>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="refund-policy.html">Refund Policy</a>
+                        <a href="shipping-policy.html">Shipping Policy</a>
+                    </div>
+                </div>
+
+            </nav>
+            <div class="icons">
+                <i class="fa fa-search"></i>
+                <i class="fa fa-user"></i>
+                <i class="fa fa-heart"></i>
+                <i class="fa fa-shopping-bag"></i>
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="product-page">
+
+        <!-- LEFT SIDE IMAGES -->
+        <div class="product-gallery">
+
+            <img src="images/CM1.avif" alt="">
+            <img src="images/CM2.avif" alt="">
+
+        </div>
+
+        <!-- RIGHT SIDE DETAILS -->
+        <div class="product-details">
+
+            <h1>CRAZY MONK SMOSH RELAXED FIT TSHIRT</h1>
+
+            <p class="price">₹699</p>
+
+            <p class="description">
+                Premium cotton fabric. Comfortable fit.
+                Perfect for everyday street style.
+            </p>
+
+            <!-- SIZE -->
+            <div class="sizes">
+
+                <h3>Select Size</h3>
+
+                <button>S</button>
+                <button>M</button>
+                <button>L</button>
+                <button>XL</button>
+
+            </div>
+
+            <!-- BUTTON -->
+            <a href="https://wa.me/91YOURNUMBER" class="buy-btn">
+                Order on WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+    <script>
+        function changeImage(element) {
+            document.getElementById("mainProductImage").src = element.src;
+        }
+    </script>
+</body>
+
+</html>
